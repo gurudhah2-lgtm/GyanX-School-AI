@@ -1,0 +1,6 @@
+{
+  "name": "GyanX School AI",
+  "description": "A modern AI learning companion app supporting students, teachers, parents, and principals with AI teaching, role-based dashboards, and bilingual learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
